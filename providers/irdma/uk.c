@@ -2243,8 +2243,8 @@ int irdma_uk_cq_init(struct irdma_cq_uk *cq, struct irdma_cq_uk_init_info *info)
 	IRDMA_RING_INIT(cq->cq_ring, cq->cq_size);
 	cq->polarity = 1;
 
-	__u32 initial_shadow = cq->cq_size - 1;
-	set_64bit_val(cq->shadow_area, 0, initial_shadow);
+	if (!cq->enable_cq_empty_check)
+		set_64bit_val(cq->shadow_area, 0, cq->cq_size - 1);
 
 	return 0;
 }
