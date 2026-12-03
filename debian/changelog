@@ -1,3 +1,11 @@
+rdma-core (64.0-2) unstable; urgency=medium
+
+  * irdma: Only initialize CQ shadow area to odd for polling CQs
+    (guard shadow_area[0] = cq_size - 1 with !cq->enable_cq_empty_check
+    to prevent spurious CEQ events on idle interrupt-driven CQs).
+
+ -- Google LLC <support@google.com>  Thu, 03 Dec 2026 15:32:01 +0000
+
 rdma-core (64.0-1) unstable; urgency=medium
 
   * Initial release for DOCA-OFED coexistence (rdma-core 64.0 /
