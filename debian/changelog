@@ -1,3 +1,11 @@
+rdma-core (64.0-3) unstable; urgency=medium
+
+  * providers/irdma: Fix CQ scrub for SRQ associated QPs and release SRQ
+    slots during CQ scrub (cherry-picked from oot-v64 PR #7 /
+    linux-rdma/rdma-core#1852).
+
+ -- Google LLC <support@google.com>  Thu, 10 Dec 2026 17:37:14 +0000
+
 rdma-core (64.0-2) unstable; urgency=medium
 
   * irdma: Only initialize CQ shadow area to odd for polling CQs
