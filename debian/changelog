@@ -1,3 +1,11 @@
+rdma-core (64.0-3) unstable; urgency=medium
+
+  * debian/control: Add Provides/Replaces/Breaks for librdmacm1t64 on
+    librdmacm1 and libibnetdisc5t64 on libibnetdisc5 for Debian 13 and
+    Ubuntu 24.04/26.04 64-bit time_t transition compatibility.
+
+ -- Google LLC <support@google.com>  Fri, 18 Dec 2026 02:35:54 +0000
+
 rdma-core (64.0-2) unstable; urgency=medium
 
   * providers/irdma: Fix CQ scrub for SRQ associated QPs and release SRQ
