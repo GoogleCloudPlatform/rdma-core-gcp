@@ -223,6 +223,9 @@ Multi-Arch: same
 Section: libs
 Pre-Depends: ${misc:Pre-Depends}
 Depends: ${misc:Depends}, ${shlibs:Depends}
+Provides: librdmacm1t64 (= ${binary:Version})
+Replaces: librdmacm1t64
+Breaks: librdmacm1t64
 Description: Library for managing RDMA connections
  librdmacm is a library that allows applications to set up reliable
  connected and unreliable datagram transfers when using RDMA adapters.
@@ -335,6 +338,9 @@ Architecture: linux-any
 Multi-Arch: same
 Pre-Depends: ${misc:Pre-Depends}
 Depends: ${misc:Depends}, ${shlibs:Depends}
+Provides: libibnetdisc5t64 (= ${binary:Version})
+Replaces: libibnetdisc5t64
+Breaks: libibnetdisc5t64
 Description: InfiniBand diagnostics library
  InfiniBand is a switched fabric communications link used in
  high-performance computing and enterprise data centers. Its features
